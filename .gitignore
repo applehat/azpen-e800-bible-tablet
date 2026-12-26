@@ -1,0 +1,8 @@
+build/
+# Never publish the Bible app itself or signing keys.
+*.apk
+*.apks
+*.xapk
+*.apkm
+*.keystore
+*.jks
