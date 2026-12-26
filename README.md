@@ -1,6 +1,6 @@
 # Azpen E800 Bible tablet
 
-The Azpen E800 is an inexpensive 8-inch Android tablet sold as a "Bible tablet". This repository turns one into a good Bible: it opens straight to [Lectern](https://github.com/solafide-dev/lectern), a free Bible reader made for slow tablets, and everything that has no use on it is out of the way.
+The Azpen E800 is an inexpensive 8-inch Android tablet sold as a "Bible tablet". This repository turns one into a good Bible: it opens straight to [Lectern](https://github.com/solafide-dev/lectern), a free Bible reader made to be smooth on older hardware, and everything that has no use on it is out of the way.
 
 There is no root and no change to the firmware. One script does it, and the same script puts everything back.
 
